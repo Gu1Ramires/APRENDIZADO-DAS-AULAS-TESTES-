@@ -1,117 +1,63 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Desafio - Página Responsiva</title>
-
-<style>
-
-  /* zera as margens padrão do navegador */
-  body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    background-color: #eeeeee;
-  }
-
-  /* topo do site */
-  .topo {
-    background-color: #4a4e69;
-    color: white;
-    text-align: center;
-    padding: 30px 10px;
-  }
-
-  /* caixa que fica em volta das 3 divs */
-  .caixas {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 20px;
-    padding: 20px;
-  }
-
-  /* cada div com imagem + texto */
-  .box {
-    background-color: white;
-    width: 280px;
-    border: 1px solid #ccc;
-    text-align: center;
-    padding-bottom: 15px;
-  }
-
-  .box img {
-    width: 100%;
-    height: 180px;
-    object-fit: cover;
-  }
-
-  .box h2 {
-    font-size: 20px;
-    margin: 10px 0 5px 0;
-  }
-
-  .box p {
-    font-size: 14px;
-    color: #444;
-    padding: 0 10px;
-  }
-
-  /* rodapé */
-  .rodape {
-    text-align: center;
-    background-color: #4a4e69;
-    color: white;
-    padding: 15px;
-    margin-top: 20px;
-  }
-
-  /* ======================================
-     MEDIA QUERY - celular (telas pequenas)
-     ====================================== */
-  @media (max-width: 600px) {
-    .box {
-      width: 90%;
-    }
-  }
-
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Viagens pelo Mundo</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- topo da página -->
-  <div class="topo">
-    <h1>Meus Animais Favoritos</h1>
-    <p>Desafio - Página Responsiva</p>
-  </div>
+  <!-- ===================== HEADER ===================== -->
+  <header>git add <div class=""></div>
+    <!-- cada h1 da página tem um ID diferente -->
+    <h1 id="titulo-principal">Viagens pelo Mundo</h1>
+    <p class="texto">Um pouco dos lugares que eu mais quero conhecer (ou já conheci) por aí.</p>
+  </header>
 
-  <!-- as 3 divs com imagem e texto -->
-  <div class="caixas">
+  <!-- ===================== MAIN ===================== -->
+  <main>
+    <div class="container">
 
-    <div class="box">
-      <img src="https://picsum.photos/seed/cachorro/300/200" alt="Cachorro">
-      <h2>Cachorro</h2>
-      <p>É o animal mais fiel que existe. Adoro brincar e passear com eles no parque.</p>
+      <h1 id="titulo-destinos">Meus Destinos Favoritos</h1>
+
+      <!-- div que agrupa os cards de destino -->
+      <div class="cards">
+
+        <div class="card">
+          <img src="https://picsum.photos/seed/paris/400/260" alt="Torre Eiffel em Paris">
+          <h2 class="subtitulo">Paris, França</h2>
+          <p class="texto">A cidade luz é conhecida pela Torre Eiffel, pelos museus e pelas ruas cheias de história. Um dos destinos que estão no topo da minha lista.</p>
+        </div>
+
+        <div class="card">
+          <img src="https://picsum.photos/seed/japao/400/260" alt="Templo tradicional no Japão">
+          <h2 class="subtitulo">Japão</h2>
+          <p class="texto">A mistura de tradição e tecnologia me fascina. Quero muito conhecer Tóquio e também as cidades menores, mais tranquilas.</p>
+        </div>
+
+        <div class="card">
+          <img src="https://picsum.photos/seed/patagonia/400/260" alt="Montanhas nevadas na Patagônia">
+          <h2 class="subtitulo">Patagônia</h2>
+          <p class="texto">Paisagens de tirar o fôlego, montanhas geladas e trilhas incríveis. Um destino perfeito pra quem gosta de natureza.</p>
+        </div>
+
+      </div>
+
+      <!-- div separada para o bloco de texto sobre viagens -->
+      <div class="secao-sobre">
+        <h2 class="subtitulo">Por que eu amo viajar</h2>
+        <p class="texto">Viajar é a melhor forma que eu encontrei de sair da rotina e enxergar o mundo com outros olhos. Cada lugar novo traz uma referência diferente de cultura, arquitetura e design.</p>
+        <p class="texto">Além disso, é sempre uma oportunidade de aprender um pouco mais sobre mim mesmo e sobre como as pessoas vivem em lugares completamente diferentes do meu dia a dia.</p>
+      </div>
+
     </div>
+  </main>
 
-    <div class="box">
-      <img src="https://picsum.photos/seed/gato/300/200" alt="Gato">
-      <h2>Gato</h2>
-      <p>Independente, mas super carinhoso na hora certa. Gosto de ver eles dormindo.</p>
-    </div>
-
-    <div class="box">
-      <img src="https://picsum.photos/seed/passaro/300/200" alt="Pássaro">
-      <h2>Pássaro</h2>
-      <p>O canto deles de manhã é uma das coisas mais relaxantes de se ouvir.</p>
-    </div>
-
-  </div>
-
-  <!-- rodapé -->
-  <div class="rodape">
-    <p>Feito como exercício de HTML e CSS responsivo</p>
-  </div>
+  <!-- ===================== FOOTER ===================== -->
+  <footer>
+    <p class="texto">Desafio — Página HTML e CSS — 2026</p>
+  </footer>
 
 </body>
 </html>
